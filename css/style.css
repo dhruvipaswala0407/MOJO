@@ -1,0 +1,135 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+.w-8{width:8%;}
+.w-16{width:16%;}
+.w-25{width:25%;}
+.w-33{width:33%;}
+.w-50{width:50%}
+.w-42{width:42%;}
+.w-75{width:75%;}
+.w-83{width:83%;}
+.d-flex{display:flex;}
+.justify-between{justify-content: space-between;}
+.align-center{align-items: center;}
+.justify-center{justify-content: center;}
+.justify-around{justify-content: space-around;}
+.gap-20{gap: 20px;}
+.gap-50{gap: 50px;}
+.w-20{width:20%}
+img{width:100%;}
+.font-20{font-size:20px;}
+.text-center{text-align: center;}
+.margin-auto{margin: auto;}
+header{background-color: black;}
+.d-none{display:none;}
+.container{
+    max-width: 1320px;
+    margin:0 auto;
+    padding:0 16px;
+}
+.row{
+    display: flex;
+    flex-wrap: wrap;
+}
+.menu-bar,.category{
+    background-color: black;
+    color: white;
+    padding: 20px 0;
+}
+.logo{
+    font-size: 25px;
+}
+.navigation{
+    font-size: 17px;
+}
+.navigation ul li:hover,.category ul li:hover,.social-icon span{
+    cursor: pointer;
+    scale: 1.04;
+}
+.category{
+    background-color: #391EFE;
+    padding: 27px 0;
+    font-size: 17px;
+}
+nav{
+    padding: 20px 0;
+    color:#C2C2C2 ;
+}
+.hero-banner{
+    background-color: #282A37;
+    color: white;
+    padding:10px 0;
+}
+.heding{
+    font-size:3rem;
+}
+.pera{
+    font-size: 13px;
+    margin: 15px 0;
+}
+.hero-content button{
+    padding: 10px 15px;
+    font-size: 12px;
+    border:2px solid #4024CE ;
+    background-color: transparent;
+    border-radius: 25px;
+    color: white;
+    margin: 10px 0 0 0;
+}
+.other-shoes-content h2{
+    font-size: 35px;
+    margin: 50px 0 10px 0;
+}
+.other-shoes-content p{
+    color:#C2C2C2;
+    font-weight:200;
+    font-size: 18px;
+}
+.shoe-info{
+    margin: 25px 0 35px 0;
+}
+.shoes-1,.shoes-2,.shoes-3{
+    background-color: #dcdada59;
+    border-radius: 10px;
+}
+.shoe-content h4{
+    font-size: 20px;
+}
+.shoe-content p{
+    font-size: 14px;
+    color:#C2C2C2;
+    margin: 5px 0;
+}
+.shoe-content p:last-child{
+    font-size: 18px;
+    color: #4024CE;
+    font-weight: 800;
+    padding-bottom: 10px;
+}
+.preference{
+    color:#C2C2C2;
+    font-size: 15px;
+    margin-bottom: 10%;
+}
+footer{
+    background-color:black;
+    padding: 15px 0;
+    color: white;
+}
+.copyright,.service{
+    font-size: 13px;
+}
+.social-icon span{
+    font-size: 25px;
+}
+.service{
+    text-align: end;
+}
+
+
